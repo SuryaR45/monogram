@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        margin: 0;
+        box-sizing: border-box;
+        font-family: prompt, sans-serif;
+        font-size: 1rem;
+      }
+      #navbar {
+        align-items: center;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        letter-spacing: 2px;
+        position: sticky;
+        z-index: 1;
+        top: 10px;
+        transition: top 0.3s ease;
+        width: 100%;
+
+      }
+      nav{
+        background-color: #1a2456;
+      }
+      nav a{
+        color: #f4b29e;
+        font-size: 13px;
+       
+      }
+      .navbar-nav a{
+        color: #eda994;
+      }
+
+      .figure img.image-main {
+        display: none;
+      }
+      .figure:hover img.image-main {
+        display: inline;
+      }
+      .figure:hover img.image-hover {
+        display: none;
+      }
+      .row h5, p {
+        color: #1a2456;
+      }
+
+      .card .position-absolute {
+        right: 12px;
+        top: 12px;
+        padding: 6px;
+        background-color: #ff8b68;
+        font-size: 10px;
+        font-weight: bold;
+      }
+      .card-body button {
+        display: none;
+      }
+      button {
+        background-color: #1a2456;
+        font-size: 10px;
+        font-weight: 600;
+      }
+      .card-body:hover button {
+        display: inline;
+      }
+      .card-body:hover a {
+        display: none;
+      }
+      footer a{
+        display: block;
+        color: #eda994;
+        font-size: 14px;
+        line-height: 26px;
+        text-decoration: none;
+      }
+      .footer{
+        background-color: #1a2456;
+        font-size: 3px;
+      }
+      footer p{
+        color: #ebaa97;
+        font-size: 14px;
+      }
+      .container input{
+         background-color: #1a2456;
+         border: 1px solid #eaa996 ;
+        
+      }
+      .but1{
+        background-color: #eaa996;
+        width: 60px;
+        height: 30px;
+      margin-left: 10px;
+      text-align: center;
+        
+        
+      }
+     
+     
+    </style>
+  </head>
+  <body>
+    <nav
+      id="navbar"
+      class="navbar navbar-expand-lg  d-flex space-between"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">MONOGRAM</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNavDropdown"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#">HOW IT WORK</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdownMenuLink"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                WORKFLOWS
+              </a>
+              <ul
+                class="dropdown-menu"
+                aria-labelledby="navbarDropdownMenuLink"
+              >
+                <li><a class="dropdown-item" href="#">AUDIO CONSOLE</a></li>
+                <li><a class="dropdown-item" href="#">VIDEO CONSOLE</a></li>
+                <li><a class="dropdown-item" href="#">MINI CONSOLE</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">DOWNLOAD</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">BLOG</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">SUPPORT</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Shop</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdownMenuLink"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                USD $
+              </a>
+              <ul
+                class="dropdown-menu"
+                aria-labelledby="navbarDropdownMenuLink"
+              >
+                <li><a class="dropdown-item" href="#">INR $</a></li>
+                <li><a class="dropdown-item" href="#">CAD %</a></li>
+                <li><a class="dropdown-item" href="#">EURO &</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section>
+      <div class="container-fluid m-auto">
+        <img src="section1.png" alt="" width="100%" />
+      </div>
+
+      <div class="row container my-5 m-auto">
+        <div class="card figure col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Everyday-Bundle-Mocks-final_1366x911_crop_center.jpg.webp?v=1660013247"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            class="image-hover"
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Everyday-Bundle-Mocks-horizontal_1366x911_crop_center.jpg.webp?v=1668446709"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                MINI CONSOLE
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+
+            <p class="card-text">
+              Ideal for everyday shortcuts. Adaptable to any workflow..
+            </p>
+          </div>
+        </div>
+
+        <div class="card figure col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_TravelerClosedBracket1_Monogram_May20204517_d3899632-1a43-425f-a16a-1d5b968810c7_1366x911_crop_center.jpg.webp?v=1623682377"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            class="image-hover"
+            width="100%"
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_TravelerBracket1_Monogram_May2020_4561_30a35bd4-01b4-44db-894a-e06162d8ab77_1366x911_crop_center.jpg.webp?v=1668433146"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                AUDIO CONSOLE
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+
+            <p class="card-text">
+              Ideal for everyday shortcuts. Adaptable to any workflow..
+            </p>
+          </div>
+        </div>
+
+        <div class="card figure col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_StudioClosedBracket1_Monogram_May20204507_548446cb-17c9-4fc2-8b12-ae1b1a308a7e_1366x911_crop_center.jpg.webp?v=1623269261"
+            class="card-img-top image-main"
+            alt=""
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            class="image-hover"
+            width="100%"
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_StudioBracket1_Monogram_May2020_4558_53685b21-b09f-45b0-85a2-180d6acfafac_1366x911_crop_center.jpg.webp?v=1668433210"
+            alt=""
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                PHOTO CONSOLE
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+
+            <p class="card-text">
+              Ideal for everyday shortcuts. Adaptable to any workflow..
+            </p>
+          </div>
+        </div>
+
+        <div class="card figure col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_MasterClosedBracket1_Monogram_May20204494_1366x911_crop_center.jpg.webp?v=1623682600"
+            class="card-img-top image-main"
+            alt=""
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            class="image-hover"
+            width="100%"
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_MasterBracket1_Monogram_May2020_4555_1366x911_crop_center.jpg.webp?v=1668433240"
+            alt=""
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                VIDEO CONSOLE
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+
+            <p class="card-text">
+              Ideal for everyday shortcuts. Adaptable to any workflow..
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container m-auto">
+        <div class="card figure">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_Multipad-v2_1366x925_crop_center.png.webp?v=1711651403"
+            class="card-img-top image-main img-fluid"
+            alt=""
+            width="100%"
+          />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_2_878639a5-2865-4c4f-a21e-498f3a3db3b8_1366x768_crop_center.jpg.webp?v=1712087494"
+            alt=""
+            class="image-hover img-fluid"
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Monogram Keyboard + Multipad
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+            <p class="card-text">Adaptable to any workflow.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container-fluid">
+        <img src="section2.png" alt="" width="100%" />
+      </div>
+
+      <div class="row container m-auto my-5">
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/files/preview_images/d1564dbc344144d594c1e602d3ab46d7.thumbnail.0000000000_1366x768_crop_center.jpg.webp?v=1712243546"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+            height="300px"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboardv2_1366x1363_crop_center.png.webp?v=1711651435"
+            alt=""
+            class="image-hover"
+            width="100%"
+            height="300px"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                VIDEO CONSOLE
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/files/MonogramMultipad_1366x993_crop_center.png.webp?v=1711648070"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_3_45ca86e3-ee84-48a0-b55d-c991d2e57e3c_1366x768_crop_center.jpg.webp?v=1712087520"
+            alt=""
+            class="image-hover"
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                VIDEO CONSOLE
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_CoreBracket1_Monogram_May2020_4578_6683fd8e-be63-45bb-9fbd-dd82a4838db8_1366x911_crop_center.jpg.webp?v=1593651640"
+            class="card-img-top image-main h-100"
+            alt=""
+            width="100%"
+            height="auto"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_CoreBracket1_Monogram_May20204545_ccb8b10a-0772-448b-9857-a14fa83bd5b7_1366x911_crop_center.jpg.webp?v=1593651640"
+            alt=""
+            class="image-hover h-100"
+            width="100%"
+            height="auto"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Monogram Core
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >$130</a
+                >
+                <button class="rounded-circle text-white">shop now</button>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_SliderBracket1_Monogram_May2020_4565_f941e8d9-d194-47ee-a54a-79132f105e34_1366x911_crop_center.jpg.webp?v=1593651879"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_SliderHeroBracket1_Monogram_May20204536_8b0e1987-0315-491e-9951-a9404031b55a_1366x911_crop_center.jpg.webp?v=1593651879"
+            alt=""
+            class="image-hover"
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Slider Module
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_OrbiterHero_Monogram_May2020_4568_3d64e8b3-71ce-441a-9fcd-2b054c423310_1366x911_crop_center.jpg.webp?v=1593651849"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_OrbiterBracket1_Monogram_May20204542_50105ec2-8b68-4ed5-ac4e-ac261c36459c_1366x911_crop_center.jpg.webp?v=1593651849"
+            alt=""
+            class="image-hover"
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Orbiter Module
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_KeysBracket1_Monogram_May2020_4571_43b65ca9-4fde-4f55-9f0e-32374554ce76_1366x911_crop_center.jpg.webp?v=1593651769"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_KeysBracket1_Monogram_May20204548_c26eef0c-c95c-40e6-8fd3-abe1f59abfcd_1366x911_crop_center.jpg.webp?v=1593651769"
+            alt=""
+            class="image-hover"
+            width="100%"
+            height="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Essential Keys
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_DialBracket1_Monogram_May2020_4575_981a6401-f834-4094-9a6e-6cd7d0b374ca_1366x911_crop_center.jpg.webp?v=1593651701"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_DialHeroBracket1_Monogram_May20204539_375e79fb-32f0-447b-b606-3dd0ac8318f6_1366x911_crop_center.jpg.webp?v=1593651701"
+            alt=""
+            class="image-hover"
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Dial Module
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/20221018_MonogramCC_Case_02_1366x911_crop_center.jpg.webp?v=1666799808"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/20221018_MonogramCC_Case_06_1366x911_crop_center.jpg.webp?v=1666726898"
+            alt=""
+            class="image-hover"
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Monogram Carrying Case
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >sold out</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-video-final-august_1366x984_crop_center.jpg.webp?v=1661441054"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-video-final-august_1366x984_crop_center.jpg.webp?v=1661441054"
+            alt=""
+            class="image-hover"
+            width="100%"
+          />
+          <p class="position-absolute">PRE-ORDER</p>
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p class="text-decoration-none card-title h5 fw-bold">
+                Console Pack: Video
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >$75</a
+                >
+                <button class="rounded-pill text-white">shop now</button>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-photo-final-august_1366x984_crop_center.jpg.webp?v=1661440997"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-photo-final-august_1366x984_crop_center.jpg.webp?v=1661440997"
+            alt=""
+            class="image-hover"
+            width="100%"
+          />
+
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Console Pack: Photo
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >$65</a
+                >
+                <button class="rounded-pill text-white">shop now</button>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+          src=https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-midi-final-august_1366x984_crop_center.jpg.webp?v=1661440892"
+          class="card-img-top image-main" alt="" width="100%" />
+
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-midi-final-august_1366x984_crop_center.jpg.webp?v=1661440892"
+            alt=""
+            class="image-hover"
+            width="100%"
+          />
+
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Console Pack: Audio
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >$125</a
+                >
+                <button class="rounded-pill text-white">shop now</button>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card figure col-lg-4 col-md-6">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/Care-updated-traveler_1366x904_crop_center.jpg.webp?v=1633483052"
+            class="card-img-top image-main"
+            alt=""
+            width="100%"
+          />
+
+          <img
+            src="https://cdn.shopify.com/s/files/1/0974/7950/products/MONO_CONSOLE_CARE_STU_453eaa1a-02d9-4ba7-9d9a-8d05e2915f8f_1366x904_crop_center.jpg.webp?v=1633485492"
+            alt=""
+            class="image-hover"
+            width="100%"
+          />
+
+          <div class="card-body">
+            <div class="d-flex justify-content-between">
+              <p
+                class="text-decoration-none card-title h5 fw-bold text-uppercase"
+              >
+                Monogram Care
+              </p>
+              <p>
+                <a class="text-decoration-none text-muted fs-1.25rem" href=""
+                  >$23-45</a
+                >
+                <button class="rounded-pill text-white">shop now</button>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container-fluid footer row py-5 px-5">
+        <div class="container col-md-2 ">
+          <p>Monogram</p>
+          <p>305 King St. W.Suite 502Kitchener, ONCanada</p>
+        </div>
+
+        <div class="container col-md-2 ">
+          <p>Quick Links</p>
+          <a href="">Home</a>
+          <a href="">How it Works</a>
+          <a href="">Shop</a>
+          <a href="">Download</a>
+        </div>
+
+        <div class="container col-md-2">
+          <p>Help</p>
+          <a href="">FAQs</a><a href="">Support Center</a
+          ><a href="">Shipping and Sales</a>
+        </div>
+
+        <div class="container col-md-2">
+          <p>Information</p>
+          <a href="">About Us </a><a href="">Work with us</a
+          ><a href="">Privacy Policy</a><a href="">Terms of Use</a
+          ><a href="">Terms of Sale</a>
+          <a href="">press kit</a>
+        </div>
+
+        <div class="container  col-md-3 ">
+          <p>Subscribe to Monogram</p>
+          <p>Master productivity with Creative Console and get all the latest Monogram news.</p>
+          <input class="d-inline but" type="text" placeholder="Email address"><button class="rounded-pill but1">submit</button>
+         <i class="bi bi-instagram"></i>
+          <i class="fa-brands fa-square-twitter fs-4 mt-2" style="color: #eaa996;"></i>
+          <i class="fa-brands fa-facebook fs-4" style="color: #eaa996;"></i>
+          <i class="fa-brands fa-youtube fs-4" style="color: #eaa996;"></i>
+          <p class="mt-3">
+            @ monogram 2025
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
